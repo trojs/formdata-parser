@@ -44,7 +44,7 @@
         "url": "https://github.com/sponsors/w3nl"
     },
     "devDependencies": {
-        "@trojs/lint": "^0.4.0",
+        "@trojs/lint": "^0.5.0",
         "eslint": "^9.29.0",
         "globals": "^17.0.0",
         "jscpd": "^4.0.5"
